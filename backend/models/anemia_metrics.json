@@ -1,0 +1,307 @@
+{
+ "task": "Anemia type from complete blood count values (shown to patients only as a non-diagnostic note)",
+ "dataset": {
+  "name": "Anemia dataset \u2014 Tokat Gaziosmanpa\u015fa University (K\u0131l\u0131\u00e7arslan, \u00c7elik & \u015eahin)",
+  "source": "https://data.mendeley.com/datasets/dt89jydgnv/1",
+  "doi": "10.17632/dt89jydgnv.1",
+  "licence": "CC BY 4.0",
+  "rows_raw": 15300,
+  "missing_values": 0,
+  "duplicate_rows_removed": 88,
+  "rows": 15212,
+  "train": 12169,
+  "test": 3043,
+  "split": "stratified 80/20 train/test, random_state 42",
+  "class_balance": {
+   "no_anemia": 9672,
+   "hgb_anemia": 1015,
+   "iron_deficiency_anemia": 4175,
+   "folate_deficiency_anemia": 152,
+   "b12_deficiency_anemia": 198
+  },
+  "gender_coding": "0 = female, 1 = male",
+  "identical_feature_rows_in_train_and_test": 0,
+  "same_features_different_label_rows": 0
+ },
+ "classes": {
+  "no_anemia": "No anemia",
+  "hgb_anemia": "Anemia (low haemoglobin) without iron, B12 or folate deficiency",
+  "iron_deficiency_anemia": "Iron-deficiency anemia",
+  "folate_deficiency_anemia": "Folate-deficiency anemia",
+  "b12_deficiency_anemia": "Vitamin B12-deficiency anemia"
+ },
+ "feature_sets": {
+  "all_columns": [
+   "GENDER",
+   "WBC",
+   "NE#",
+   "LY#",
+   "MO#",
+   "EO#",
+   "BA#",
+   "RBC",
+   "HGB",
+   "HCT",
+   "MCV",
+   "MCH",
+   "MCHC",
+   "RDW",
+   "PLT",
+   "MPV",
+   "PCT",
+   "PDW",
+   "SD",
+   "SDTSD",
+   "TSD",
+   "FERRITTE",
+   "FOLATE",
+   "B12"
+  ],
+  "cbc_all": [
+   "GENDER",
+   "WBC",
+   "NE#",
+   "LY#",
+   "MO#",
+   "EO#",
+   "BA#",
+   "RBC",
+   "HGB",
+   "HCT",
+   "MCV",
+   "MCH",
+   "MCHC",
+   "RDW",
+   "PLT",
+   "MPV",
+   "PCT",
+   "PDW"
+  ],
+  "deployed_cbc": [
+   "GENDER",
+   "HGB",
+   "RBC",
+   "HCT",
+   "MCV",
+   "MCH",
+   "MCHC",
+   "RDW"
+  ]
+ },
+ "leakage": {
+  "label_revealing_columns": [
+   "SD",
+   "SDTSD",
+   "TSD",
+   "FERRITTE",
+   "FOLATE",
+   "B12"
+  ],
+  "finding": "With ferritin, folate, B12 and the iron studies the best model is almost perfect, because the class labels were set from those values. They are not part of a CBC, so the deployed model does not use them.",
+  "single_column_macro_f1": {
+   "GENDER": 0.09,
+   "WBC": 0.148,
+   "NE#": 0.173,
+   "LY#": 0.145,
+   "MO#": 0.163,
+   "EO#": 0.164,
+   "BA#": 0.138,
+   "RBC": 0.285,
+   "HGB": 0.345,
+   "HCT": 0.2,
+   "MCV": 0.262,
+   "MCH": 0.284,
+   "MCHC": 0.234,
+   "RDW": 0.225,
+   "PLT": 0.212,
+   "MPV": 0.078,
+   "PCT": 0.236,
+   "PDW": 0.084,
+   "SD": 0.239,
+   "SDTSD": 0.239,
+   "TSD": 0.266,
+   "FERRITTE": 0.281,
+   "FOLATE": 0.223,
+   "B12": 0.192
+  }
+ },
+ "comparison": {
+  "all_columns": {
+   "logistic_regression": {
+    "accuracy": 0.9399,
+    "precision": 0.7228,
+    "recall": 0.9219,
+    "f1": 0.7861,
+    "train_seconds": 0.36
+   },
+   "random_forest": {
+    "accuracy": 0.9915,
+    "precision": 0.9533,
+    "recall": 0.9694,
+    "f1": 0.9612,
+    "train_seconds": 1.97
+   },
+   "xgboost": {
+    "accuracy": 0.9993,
+    "precision": 0.9949,
+    "recall": 0.9923,
+    "f1": 0.9935,
+    "train_seconds": 1.83
+   }
+  },
+  "cbc_all": {
+   "logistic_regression": {
+    "accuracy": 0.8245,
+    "precision": 0.4631,
+    "recall": 0.5364,
+    "f1": 0.4508,
+    "train_seconds": 0.41
+   },
+   "random_forest": {
+    "accuracy": 0.9139,
+    "precision": 0.5891,
+    "recall": 0.4644,
+    "f1": 0.4711,
+    "train_seconds": 2.01
+   },
+   "xgboost": {
+    "accuracy": 0.8998,
+    "precision": 0.4744,
+    "recall": 0.4749,
+    "f1": 0.4692,
+    "train_seconds": 2.26
+   }
+  },
+  "deployed_cbc": {
+   "logistic_regression": {
+    "accuracy": 0.8212,
+    "precision": 0.4484,
+    "recall": 0.5142,
+    "f1": 0.4377,
+    "train_seconds": 0.38,
+    "cv_macro_f1_train": 0.4481
+   },
+   "random_forest": {
+    "accuracy": 0.9024,
+    "precision": 0.5645,
+    "recall": 0.4718,
+    "f1": 0.4725,
+    "train_seconds": 1.99,
+    "cv_macro_f1_train": 0.4872
+   },
+   "xgboost": {
+    "accuracy": 0.8791,
+    "precision": 0.4936,
+    "recall": 0.5,
+    "f1": 0.4931,
+    "train_seconds": 1.65,
+    "cv_macro_f1_train": 0.4899
+   }
+  }
+ },
+ "selected": {
+  "feature_set": "deployed_cbc",
+  "model": "xgboost",
+  "selected_by": "5-fold CV macro F1 on the train split",
+  "test": {
+   "accuracy": 0.8791,
+   "precision": 0.4936,
+   "recall": 0.5,
+   "f1": 0.4931,
+   "per_class": {
+    "no_anemia": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1-score": 1.0,
+     "support": 1935.0
+    },
+    "hgb_anemia": {
+     "precision": 0.32432432432432434,
+     "recall": 0.4729064039408867,
+     "f1-score": 0.3847695390781563,
+     "support": 203.0
+    },
+    "iron_deficiency_anemia": {
+     "precision": 0.8569500674763832,
+     "recall": 0.7604790419161677,
+     "f1-score": 0.8058375634517766,
+     "support": 835.0
+    },
+    "folate_deficiency_anemia": {
+     "precision": 0.2,
+     "recall": 0.16666666666666666,
+     "f1-score": 0.18181818181818182,
+     "support": 30.0
+    },
+    "b12_deficiency_anemia": {
+     "precision": 0.08695652173913043,
+     "recall": 0.1,
+     "f1-score": 0.09302325581395349,
+     "support": 40.0
+    },
+    "accuracy": 0.8790667104830759,
+    "macro avg": {
+     "precision": 0.4936461827079676,
+     "recall": 0.5000104225047441,
+     "f1-score": 0.49308970803241364,
+     "support": 3043.0
+    },
+    "weighted avg": {
+     "precision": 0.8957835705061397,
+     "recall": 0.8790667104830759,
+     "f1-score": 0.8856911132442337,
+     "support": 3043.0
+    }
+   },
+   "confusion_matrix": [
+    [
+     1935,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     96,
+     80,
+     7,
+     20
+    ],
+    [
+     0,
+     170,
+     635,
+     10,
+     20
+    ],
+    [
+     0,
+     14,
+     9,
+     5,
+     2
+    ],
+    [
+     0,
+     16,
+     17,
+     3,
+     4
+    ]
+   ],
+   "train_seconds": 1.65,
+   "cv_macro_f1_train": 0.4899
+  }
+ },
+ "patient_note": {
+  "class": "iron_deficiency_anemia",
+  "min_precision_target": 0.85,
+  "threshold": 0.5,
+  "shown_for": 683,
+  "precision": 0.87701317715959,
+  "recall": 0.7173652694610778,
+  "why_only_this_class": "From CBC values alone the model separates 'no anemia' (defined by haemoglobin) and iron-deficiency anemia; HGB anemia, folate and B12 deficiency are not reliably separated, so no note is shown for them."
+ },
+ "seconds": 47.7
+}

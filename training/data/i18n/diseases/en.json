@@ -1,0 +1,470 @@
+{
+ "diabetes": {
+  "name": "Diabetes",
+  "description": "A long-term condition where blood sugar stays higher than normal because the body does not make or use insulin well.",
+  "care": [
+   "Get fasting blood sugar and HbA1c tested",
+   "Limit sugar, sweets and refined flour (maida)",
+   "Walk 30 minutes daily",
+   "Take prescribed medicines regularly"
+  ],
+  "urgent": [
+   "Confusion or fainting",
+   "Very high sugar with vomiting",
+   "Fruity-smelling breath"
+  ],
+  "specialist": "Endocrinologist / General Physician"
+ },
+ "hypertension": {
+  "name": "Hypertension",
+  "description": "Blood pressure that stays at or above 140/90 mmHg. It often has no symptoms but raises the risk of heart attack and stroke.",
+  "care": [
+   "Check BP regularly and keep a log",
+   "Reduce salt, pickles and papad",
+   "Exercise and manage stress",
+   "Avoid smoking and alcohol"
+  ],
+  "urgent": [
+   "Severe sudden headache",
+   "Chest pain",
+   "Weakness on one side of body or slurred speech"
+  ],
+  "specialist": "General Physician / Cardiologist"
+ },
+ "asthma": {
+  "name": "Asthma",
+  "description": "A long-term condition where the airways swell and narrow, causing wheezing and breathlessness that comes in episodes.",
+  "care": [
+   "Keep your inhaler with you",
+   "Avoid dust, smoke and known triggers",
+   "Follow your asthma action plan",
+   "Get a lung function test (spirometry)"
+  ],
+  "urgent": [
+   "Lips or nails turning blue",
+   "Cannot speak full sentences",
+   "Inhaler not helping"
+  ],
+  "specialist": "Pulmonologist"
+ },
+ "arthritis": {
+  "name": "Arthritis",
+  "description": "Inflammation or wear of the joints causing pain, stiffness and swelling. Osteoarthritis and rheumatoid arthritis are the common types.",
+  "care": [
+   "Do gentle exercises and stretching",
+   "Keep a healthy weight to reduce joint load",
+   "Use warm compresses for stiffness",
+   "See a doctor for blood tests and X-ray"
+  ],
+  "urgent": [
+   "Hot, red, very swollen joint with fever",
+   "Sudden inability to use a joint"
+  ],
+  "specialist": "Rheumatologist / Orthopedic"
+ },
+ "obesity": {
+  "name": "Obesity",
+  "description": "Excess body fat (usually BMI 30 or above; 25+ is considered high risk for Indians) that increases the risk of diabetes, heart disease and joint problems.",
+  "care": [
+   "Check your BMI and waist size",
+   "Cut fried food, sugary drinks and late-night eating",
+   "Aim for 150 minutes of activity per week",
+   "Get sugar, thyroid and lipid tests"
+  ],
+  "urgent": [
+   "Breathing pauses during sleep",
+   "Chest pain on exertion"
+  ],
+  "specialist": "General Physician / Dietitian"
+ },
+ "pneumonia": {
+  "name": "Pneumonia",
+  "description": "An infection that inflames the air sacs in one or both lungs, which may fill with fluid or pus.",
+  "care": [
+   "See a doctor soon — antibiotics may be needed",
+   "Rest and drink plenty of fluids",
+   "Get a chest X-ray if advised",
+   "Check oxygen level with a pulse oximeter if available"
+  ],
+  "urgent": [
+   "Oxygen below 94%",
+   "Bluish lips",
+   "Confusion or severe breathlessness"
+  ],
+  "specialist": "Pulmonologist / General Physician"
+ },
+ "bronchitis": {
+  "name": "Bronchitis",
+  "description": "Inflammation of the airways (bronchi), usually after a cold or flu, causing a cough that can last for weeks.",
+  "care": [
+   "Rest and drink warm fluids",
+   "Steam inhalation can ease mucus",
+   "Avoid smoke and dust",
+   "See a doctor if cough lasts over 3 weeks"
+  ],
+  "urgent": [
+   "Coughing blood",
+   "High fever for more than 3 days",
+   "Severe breathlessness"
+  ],
+  "specialist": "Pulmonologist / General Physician"
+ },
+ "tuberculosis": {
+  "name": "Tuberculosis (TB)",
+  "description": "A bacterial infection that mainly affects the lungs. It is curable with a full course of medicines, available free under India's national TB programme.",
+  "care": [
+   "Get a sputum test and chest X-ray",
+   "Free testing and treatment at government DOTS centres",
+   "Never stop TB medicines midway",
+   "Cover your mouth while coughing"
+  ],
+  "urgent": [
+   "Coughing large amounts of blood",
+   "Severe breathlessness"
+  ],
+  "specialist": "Pulmonologist / DOTS Centre"
+ },
+ "common_cold": {
+  "name": "Common Cold",
+  "description": "A mild viral infection of the nose and throat that usually gets better on its own in 7–10 days.",
+  "care": [
+   "Rest and drink warm fluids",
+   "Steam inhalation and salt-water gargles",
+   "Honey with warm water can soothe the throat (not for babies under 1)",
+   "Antibiotics do not help a cold"
+  ],
+  "urgent": [
+   "Fever above 102°F for more than 3 days",
+   "Difficulty breathing"
+  ],
+  "specialist": "General Physician"
+ },
+ "influenza": {
+  "name": "Influenza (Flu)",
+  "description": "A contagious viral infection that comes on suddenly with fever and body aches; usually lasts about a week.",
+  "care": [
+   "Rest at home and avoid spreading it",
+   "Drink fluids; paracetamol can reduce fever as per label",
+   "Yearly flu vaccine helps prevent it",
+   "See a doctor if you are elderly, pregnant or have chronic illness"
+  ],
+  "urgent": [
+   "Breathing difficulty",
+   "Persistent chest pain",
+   "Confusion or seizures"
+  ],
+  "specialist": "General Physician"
+ },
+ "gastroenteritis": {
+  "name": "Gastroenteritis",
+  "description": "An infection of the stomach and intestines, often from contaminated food or water, causing diarrhoea and vomiting.",
+  "care": [
+   "Drink ORS frequently in small sips",
+   "Eat light food like khichdi, curd rice, banana",
+   "Wash hands and drink clean water",
+   "Zinc is recommended for children with diarrhoea"
+  ],
+  "urgent": [
+   "No urine for 8+ hours",
+   "Blood in stool",
+   "Very drowsy child or sunken eyes"
+  ],
+  "specialist": "General Physician / Gastroenterologist"
+ },
+ "malaria": {
+  "name": "Malaria",
+  "description": "A mosquito-borne parasitic infection causing cycles of fever with chills and sweating.",
+  "care": [
+   "Get a malaria blood test (RDT or smear) quickly",
+   "Take the full course of prescribed anti-malarials",
+   "Use mosquito nets and repellents",
+   "Remove standing water near home"
+  ],
+  "urgent": [
+   "Confusion or seizures",
+   "Yellow eyes with dark urine",
+   "Severe weakness or unable to eat"
+  ],
+  "specialist": "General Physician"
+ },
+ "dengue": {
+  "name": "Dengue",
+  "description": "A viral infection spread by Aedes mosquitoes (which bite in the daytime), causing high fever and severe body pain.",
+  "care": [
+   "Get NS1 / dengue tests and platelet count",
+   "Drink plenty of fluids (ORS, coconut water)",
+   "Use paracetamol for fever; avoid ibuprofen and aspirin",
+   "Prevent mosquito breeding in coolers and pots"
+  ],
+  "urgent": [
+   "Bleeding from gums or nose",
+   "Severe stomach pain or repeated vomiting",
+   "Extreme weakness or cold clammy skin"
+  ],
+  "specialist": "General Physician"
+ },
+ "typhoid": {
+  "name": "Typhoid",
+  "description": "A bacterial infection spread through contaminated food and water, causing a fever that rises gradually over days.",
+  "care": [
+   "See a doctor for a blood culture / Typhidot test",
+   "Complete the full antibiotic course",
+   "Drink boiled or purified water",
+   "Eat freshly cooked food"
+  ],
+  "urgent": [
+   "Severe abdominal pain",
+   "Blood in stool",
+   "Confusion"
+  ],
+  "specialist": "General Physician"
+ },
+ "covid19": {
+  "name": "COVID-19",
+  "description": "A respiratory illness caused by the SARS-CoV-2 virus. Most cases are mild, but it can be serious in older people and those with chronic illness.",
+  "care": [
+   "Get tested (RT-PCR or rapid antigen)",
+   "Isolate and wear a mask around others",
+   "Monitor oxygen with a pulse oximeter",
+   "Rest and stay hydrated"
+  ],
+  "urgent": [
+   "Oxygen below 94%",
+   "Persistent chest pain or pressure",
+   "Bluish lips or confusion"
+  ],
+  "specialist": "General Physician"
+ },
+ "hepatitis": {
+  "name": "Hepatitis",
+  "description": "Inflammation of the liver, most often due to viruses (A, B, C, D, E) or alcohol. Jaundice (yellow eyes/skin) is a common sign.",
+  "care": [
+   "Get liver function tests (LFT) and hepatitis markers",
+   "Avoid alcohol completely",
+   "Do not take unnecessary medicines or herbal mixtures",
+   "Drink clean, boiled water; hepatitis B vaccine prevents B"
+  ],
+  "urgent": [
+   "Confusion or excessive sleepiness",
+   "Vomiting blood",
+   "Swollen abdomen"
+  ],
+  "specialist": "Gastroenterologist / Hepatologist"
+ },
+ "gastritis": {
+  "name": "Gastritis",
+  "description": "Inflammation of the stomach lining, often due to H. pylori infection, painkillers (NSAIDs), alcohol or spicy food.",
+  "care": [
+   "Eat small, regular meals; avoid long gaps",
+   "Reduce spicy, oily food, tea/coffee and alcohol",
+   "Avoid painkillers like ibuprofen without advice",
+   "See a doctor if it lasts more than 2 weeks"
+  ],
+  "urgent": [
+   "Vomiting blood or coffee-ground material",
+   "Black tarry stools"
+  ],
+  "specialist": "Gastroenterologist / General Physician"
+ },
+ "gerd": {
+  "name": "GERD (Acid Reflux)",
+  "description": "Stomach acid repeatedly flows back into the food pipe, causing heartburn and a sour taste.",
+  "care": [
+   "Do not lie down for 2–3 hours after meals",
+   "Raise the head end of your bed",
+   "Avoid heavy, spicy, late-night meals",
+   "Reduce weight, tea/coffee and smoking"
+  ],
+  "urgent": [
+   "Chest pain spreading to arm or jaw (rule out heart attack)",
+   "Difficulty swallowing with weight loss"
+  ],
+  "specialist": "Gastroenterologist"
+ },
+ "peptic_ulcer": {
+  "name": "Peptic Ulcer",
+  "description": "Sores in the lining of the stomach or small intestine, commonly caused by H. pylori bacteria or long-term painkiller use.",
+  "care": [
+   "See a doctor for H. pylori testing",
+   "Avoid NSAID painkillers, alcohol and smoking",
+   "Eat regular meals",
+   "Complete the prescribed treatment course"
+  ],
+  "urgent": [
+   "Vomiting blood",
+   "Black stools",
+   "Sudden severe stomach pain"
+  ],
+  "specialist": "Gastroenterologist"
+ },
+ "acne": {
+  "name": "Acne",
+  "description": "A common skin condition where hair follicles get clogged with oil and dead skin, causing pimples.",
+  "care": [
+   "Wash face twice daily with a mild cleanser",
+   "Do not squeeze or pick pimples",
+   "Use non-oily (non-comedogenic) products",
+   "See a dermatologist for painful or scarring acne"
+  ],
+  "urgent": [
+   "Sudden severe swelling of face",
+   "Large painful nodules with fever"
+  ],
+  "specialist": "Dermatologist"
+ },
+ "eczema": {
+  "name": "Eczema",
+  "description": "A long-term condition (atopic dermatitis) that makes skin dry, red and very itchy; it often runs in families with asthma or allergies.",
+  "care": [
+   "Moisturise skin several times a day",
+   "Use mild, fragrance-free soap",
+   "Avoid hot showers and scratchy fabrics",
+   "Consult a dermatologist for flare-ups"
+  ],
+  "urgent": [
+   "Skin infected with pus and fever",
+   "Widespread painful blisters"
+  ],
+  "specialist": "Dermatologist"
+ },
+ "migraine": {
+  "name": "Migraine",
+  "description": "Repeated attacks of moderate to severe throbbing headache, often on one side, with nausea and sensitivity to light.",
+  "care": [
+   "Rest in a dark, quiet room during an attack",
+   "Keep a headache diary to find triggers",
+   "Sleep and eat on time; drink water",
+   "See a neurologist if attacks are frequent"
+  ],
+  "urgent": [
+   "Worst headache of your life, sudden onset",
+   "Headache with weakness, confusion or fever and stiff neck"
+  ],
+  "specialist": "Neurologist"
+ },
+ "heart_disease": {
+  "name": "Heart Disease",
+  "description": "Conditions affecting the heart, most commonly blocked heart arteries (coronary artery disease), which can lead to heart attack.",
+  "care": [
+   "Chest pain with sweating needs emergency care — call 108/112",
+   "Control BP, sugar and cholesterol",
+   "Stop smoking",
+   "Get an ECG and see a cardiologist"
+  ],
+  "urgent": [
+   "Chest pain lasting more than a few minutes",
+   "Pain spreading to arm, jaw or back with sweating",
+   "Fainting"
+  ],
+  "specialist": "Cardiologist"
+ },
+ "kidney_disease": {
+  "name": "Kidney Disease",
+  "description": "Gradual loss of kidney function. Diabetes and high blood pressure are the most common causes; early stages often have no symptoms.",
+  "care": [
+   "Get serum creatinine, eGFR and urine tests",
+   "Control blood sugar and BP",
+   "Avoid regular painkillers without advice",
+   "Limit salt; follow fluid advice from your doctor"
+  ],
+  "urgent": [
+   "Very little or no urine",
+   "Breathlessness with swelling",
+   "Confusion"
+  ],
+  "specialist": "Nephrologist"
+ },
+ "uti": {
+  "name": "Urinary Tract Infection (UTI)",
+  "description": "A bacterial infection of the bladder or urinary tract, more common in women.",
+  "care": [
+   "Drink plenty of water",
+   "Get a urine routine and culture test",
+   "Do not hold urine for long",
+   "Take antibiotics only as prescribed and complete the course"
+  ],
+  "urgent": [
+   "High fever with back/flank pain",
+   "Vomiting",
+   "UTI during pregnancy"
+  ],
+  "specialist": "General Physician / Urologist"
+ },
+ "psoriasis": {
+  "name": "Psoriasis",
+  "description": "A long-term immune-related skin condition causing thick, red patches covered with silvery scales.",
+  "care": [
+   "Moisturise regularly",
+   "Avoid scratching and skin injury",
+   "Manage stress; avoid smoking and alcohol",
+   "See a dermatologist — effective treatments exist"
+  ],
+  "urgent": [
+   "Red skin covering most of the body",
+   "Fever with widespread pus-filled bumps"
+  ],
+  "specialist": "Dermatologist"
+ },
+ "dermatitis": {
+  "name": "Dermatitis (Contact / Allergic)",
+  "description": "Skin inflammation caused by contact with an irritant or allergen (soap, metal, cosmetics, plants, medicines).",
+  "care": [
+   "Identify and stop the trigger product",
+   "Wash the area with plain water",
+   "Use a soothing moisturiser or calamine",
+   "If it started after a new medicine, tell your doctor"
+  ],
+  "urgent": [
+   "Swelling of lips, face or throat",
+   "Difficulty breathing",
+   "Peeling skin with fever after a medicine"
+  ],
+  "specialist": "Dermatologist"
+ },
+ "fungal_infection": {
+  "name": "Fungal Infection",
+  "description": "Skin infections caused by fungi, such as ringworm (daad), common in hot and humid weather.",
+  "care": [
+   "Keep the area clean and dry",
+   "Wear loose cotton clothes; do not share towels",
+   "Use antifungal cream for the full advised duration",
+   "Avoid steroid creams unless prescribed"
+  ],
+  "urgent": [
+   "Rapidly spreading rash with fever",
+   "Infection in a person with uncontrolled diabetes or low immunity"
+  ],
+  "specialist": "Dermatologist"
+ },
+ "anemia": {
+  "name": "Anemia",
+  "description": "A low level of hemoglobin in the blood, commonly due to iron deficiency. Very common in Indian women and children.",
+  "care": [
+   "Get a CBC (hemoglobin) test",
+   "Eat iron-rich food: green leafy vegetables, jaggery, dates, pulses, eggs/meat",
+   "Take vitamin C (amla, lemon) with meals; avoid tea right after food",
+   "Take iron tablets only as advised"
+  ],
+  "urgent": [
+   "Fainting",
+   "Chest pain or severe breathlessness",
+   "Black stools or heavy bleeding"
+  ],
+  "specialist": "General Physician / Haematologist"
+ },
+ "cancer": {
+  "name": "Cancer (warning signs)",
+  "description": "A group of diseases where abnormal cells grow uncontrollably. The model only flags general warning signs — cancer can only be diagnosed with medical tests.",
+  "care": [
+   "See a doctor promptly for any warning sign lasting over 2–3 weeks",
+   "Do not ignore lumps, non-healing mouth ulcers or unusual bleeding",
+   "Avoid tobacco (gutkha, khaini, cigarettes) and alcohol",
+   "Ask about screening (breast, cervical, oral)"
+  ],
+  "urgent": [
+   "Heavy unexplained bleeding",
+   "Rapidly growing lump"
+  ],
+  "specialist": "Oncologist"
+ }
+}

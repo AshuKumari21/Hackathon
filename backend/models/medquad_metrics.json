@@ -1,0 +1,9 @@
+{
+ "qa_pairs": 16359,
+ "focuses": 5126,
+ "eval_questions": 2806,
+ "focus_match_top1": 0.8253741981468282,
+ "focus_match_top3": 0.9515324305060584,
+ "focus_match_top5": 0.9722024233784747,
+ "metric": "held-out question -> retrieved QA has same focus/topic"
+}

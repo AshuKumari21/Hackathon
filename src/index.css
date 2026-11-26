@@ -1,0 +1,114 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Fonts are self-hosted via @fontsource (imported in main.tsx) — no external font requests. */
+
+:root {
+  /* Every Indian script has its own self-hosted Noto font, so no text renders as empty boxes. */
+  --indic-fonts: "Noto Sans Devanagari", "Noto Sans Bengali", "Noto Sans Tamil", "Noto Sans Telugu", "Noto Sans Gujarati",
+    "Noto Sans Kannada", "Noto Sans Malayalam", "Noto Sans Gurmukhi", "Noto Sans Oriya", "Noto Sans Arabic";
+  --page: #F7F9FB;
+  --line: #E3E8EF;
+  --ink: #0F1D2C;
+  --muted: #5B6B7F;
+  --brand: #0B7A6B;
+  --brand-hover: #096A5D;
+  --brand-tint: #E6F4F1;
+  color-scheme: light;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
+
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--ink);
+  font-family: "Plus Jakarta Sans", var(--indic-fonts), system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  min-height: 100vh;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Long words in Tamil, Malayalam, Telugu etc. may wrap instead of pushing past a 360px screen. */
+body { overflow-wrap: anywhere; }
+
+/* Devanagari pages (Hindi, Marathi, Bhojpuri): Devanagari font first. */
+html[lang="hi"] body, html[lang="mr"] body, html[lang="bho"] body {
+  font-family: "Noto Sans Devanagari", "Plus Jakarta Sans", system-ui, sans-serif;
+}
+/* All Indian scripts: taller lines for vowel signs above and below the letters. */
+html:not([lang="en"]) body { line-height: 1.75; }
+/* Urdu: Arabic-script font, right to left (dir="rtl" is set on <html>), extra line height for the script. */
+html[lang="ur"] body { font-family: "Noto Sans Arabic", "Plus Jakarta Sans", system-ui, sans-serif; line-height: 1.9; }
+
+h1, h2, h3, h4 { color: var(--ink); letter-spacing: -0.015em; line-height: 1.25; }
+html:not([lang="en"]) h1, html:not([lang="en"]) h2, html:not([lang="en"]) h3, html:not([lang="en"]) h4 { letter-spacing: 0; line-height: 1.45; }
+html[lang="ur"] h1, html[lang="ur"] h2, html[lang="ur"] h3, html[lang="ur"] h4 { line-height: 1.7; }
+
+/* Visible keyboard focus everywhere. */
+:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; border-radius: 6px; }
+
+/* Anchored landing sections clear the sticky top bar. */
+section[id] { scroll-margin-top: 84px; }
+
+summary { list-style: none; }
+summary::-webkit-details-marker { display: none; }
+
+::selection { background: var(--brand-tint); color: var(--ink); }
+
+@layer components {
+  /* Surfaces */
+  .card, .glass-panel { @apply rounded-xl border border-line bg-white; }
+  .card-raised { @apply rounded-xl border border-line bg-white shadow-raised; }
+  .surface-sunk { @apply rounded-xl border border-line bg-page; }
+
+  /* Form fields */
+  .input, .glass-input {
+    @apply w-full rounded-lg border border-line bg-white px-3.5 py-2.5 text-base text-ink transition-colors placeholder:text-muted/80;
+  }
+  .input:focus, .glass-input:focus { outline: none; border-color: var(--brand); box-shadow: 0 0 0 3px rgba(11, 122, 107, 0.15); }
+
+  /* Buttons — min 44px tall for touch */
+  .btn {
+    @apply inline-flex min-h-[44px] items-center justify-center gap-2 rounded-lg px-4 py-2 text-[15px] font-semibold transition-colors disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .btn-primary, .btn-teal { @apply btn bg-brand text-white hover:bg-brand-hover; }
+  .btn-secondary, .btn-outline { @apply btn border border-line bg-white text-ink hover:border-slate-300 hover:bg-page; }
+  .btn-danger { @apply btn bg-crit text-white hover:bg-crit-hover; }
+  .btn-ghost { @apply inline-flex items-center justify-center gap-2 rounded-lg p-2 text-muted transition-colors hover:bg-slate-100 hover:text-ink disabled:opacity-40; }
+  .btn-sm { min-height: 36px; padding: 0.375rem 0.75rem; font-size: 14px; }
+
+  /* Chips */
+  .chip { @apply inline-flex items-center gap-1.5 rounded-full border px-2.5 py-0.5 text-sm font-medium; }
+  .chip-ok { @apply chip border-ok/20 bg-ok-tint text-ok; }
+  .chip-attn { @apply chip border-attn/25 bg-attn-tint text-attn; }
+  .chip-crit { @apply chip border-crit/25 bg-crit-tint text-crit; }
+  .chip-brand, .chip-neel { @apply chip border-brand/20 bg-brand-tint text-brand; }
+  .chip-muted { @apply chip border-line bg-page text-muted; }
+
+  /* Text helpers */
+  .label { @apply text-sm font-medium text-muted; }
+  .page-title { @apply text-2xl font-bold text-ink; }
+  .regional-text { font-family: "Plus Jakarta Sans", var(--indic-fonts), sans-serif; line-height: 1.7; }
+  /* Urdu (Arabic script) reads right-to-left; paired with dir="auto" on chat text. */
+  .regional-text:dir(rtl) { text-align: right; line-height: 1.9; }
+  .tabular { font-variant-numeric: tabular-nums; }
+  .container-content { @apply mx-auto w-full max-w-content px-4 sm:px-6; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

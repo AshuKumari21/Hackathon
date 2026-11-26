@@ -1,0 +1,641 @@
+{
+ "symptom_care": {
+  "fever": {
+   "name": "Fever",
+   "care": [
+    "Rest and drink plenty of fluids — water, ORS, coconut water, soups.",
+    "Wear light clothes; sponge with lukewarm (not cold) water if you feel very hot.",
+    "Check your temperature every few hours and note it down."
+   ],
+   "otc": "Paracetamol is commonly used for fever — take it only as per the label or a doctor's advice.",
+   "caution": [
+    "Avoid ibuprofen and aspirin if dengue is possible (fever with body or joint pain, rash or pain behind the eyes).",
+    "For children, the medicine and dose must be decided by a doctor or pharmacist."
+   ],
+   "doctor": "the fever lasts more than 3 days, is very high, or comes with a rash, bleeding, severe headache, stiff neck, breathlessness or confusion — or in a baby under 3 months.",
+   "ask": [
+    "Since how many days do you have fever?",
+    "What is the highest temperature you measured?",
+    "Any other symptoms — body ache, cough, rash, vomiting or loose motions?"
+   ],
+   "food": [
+    "Light, easy-to-digest food: khichdi, dal-rice, soups, fruits.",
+    "Plenty of fluids: water, ORS, coconut water, buttermilk."
+   ]
+  },
+  "headache": {
+   "name": "Headache",
+   "care": [
+    "Rest in a quiet, dark room.",
+    "Drink enough water and don't skip meals.",
+    "Take breaks from screens; a cold or warm compress on the forehead may help."
+   ],
+   "otc": "Paracetamol is commonly used for headache — take it only as per the label or a doctor's advice.",
+   "caution": [
+    "Using painkillers very often can itself cause headaches — see a doctor if you need them often."
+   ],
+   "doctor": "the headache is sudden and very severe, follows a head injury, or comes with fever and a stiff neck, vomiting, weakness, confusion or vision changes — or keeps getting worse.",
+   "ask": [
+    "How long have you had the headache?",
+    "Where is the pain — one side, forehead or the whole head?",
+    "Any fever, vomiting or blurred vision?"
+   ],
+   "food": [
+    "Regular meals and enough water through the day.",
+    "Limit tea and coffee, and don't skip meals."
+   ]
+  },
+  "cough": {
+   "name": "Cough",
+   "care": [
+    "Drink warm fluids; honey in warm water can soothe the throat (not for babies under 1 year).",
+    "Take steam and avoid smoke, dust and cold drinks.",
+    "Rest and sleep with your head slightly raised."
+   ],
+   "otc": "Cough syrups and lozenges are sold over the counter — ask a pharmacist which suits a dry or wet cough, and follow the label.",
+   "caution": [
+    "Do not give cough or cold medicines to young children without a doctor's advice."
+   ],
+   "doctor": "the cough lasts more than 3 weeks, or comes with blood in the sputum, breathlessness, chest pain, high fever or weight loss.",
+   "ask": [
+    "Is it a dry cough or with phlegm?",
+    "Since how many days?",
+    "Any fever or breathlessness?"
+   ],
+   "food": [
+    "Warm fluids: water, soups, herbal tea, haldi doodh.",
+    "Avoid very cold drinks and fried food while coughing."
+   ]
+  },
+  "cold": {
+   "name": "Cold",
+   "care": [
+    "Rest, drink warm fluids and take steam.",
+    "Saline nose drops can ease a blocked nose.",
+    "Wash your hands often and cover coughs and sneezes."
+   ],
+   "otc": "Paracetamol for fever or body ache and saline nose drops are commonly used; anti-allergy tablets may help sneezing — follow the label or ask a pharmacist.",
+   "caution": [
+    "Antibiotics do not work for a common cold.",
+    "Children's cold medicines need a doctor's or pharmacist's advice."
+   ],
+   "doctor": "it lasts more than 10 days, or comes with high fever, breathlessness, ear pain or severe pain in the face.",
+   "ask": [
+    "Since when do you have the cold?",
+    "Any fever?",
+    "Mostly sneezing, a runny nose or a blocked nose?"
+   ],
+   "food": [
+    "Warm soups, haldi doodh and plenty of water.",
+    "Fresh fruits and vegetables."
+   ]
+  },
+  "sore_throat": {
+   "name": "Sore throat",
+   "care": [
+    "Gargle with warm salt water a few times a day.",
+    "Drink warm fluids and rest your voice.",
+    "Avoid smoking and very cold or spicy food."
+   ],
+   "otc": "Throat lozenges and paracetamol are commonly used for throat pain — follow the label.",
+   "caution": [
+    "Do not take leftover antibiotics — they need a doctor's prescription."
+   ],
+   "doctor": "you have difficulty swallowing or breathing, drooling, high fever or swelling in the neck, or it lasts more than a week.",
+   "ask": [
+    "Since when do you have throat pain?",
+    "Any fever?",
+    "Is it hard to swallow?"
+   ],
+   "food": [
+    "Soft, warm food: dalia, khichdi, soups.",
+    "Warm water and herbal tea."
+   ]
+  },
+  "diarrhoea": {
+   "name": "Loose motions",
+   "care": [
+    "Drink ORS after every loose stool, plus water and other fluids.",
+    "Keep eating light food: khichdi, curd-rice, banana.",
+    "Wash hands with soap and drink safe — boiled or filtered — water."
+   ],
+   "otc": "ORS is the most important treatment; for children, zinc is often added on a doctor's or health worker's advice.",
+   "caution": [
+    "Avoid anti-diarrhoea tablets in children, or if there is blood in the stool or high fever, unless a doctor advises."
+   ],
+   "doctor": "there is blood in the stool, signs of dehydration (very little urine, dry mouth, dizziness), high fever, or it lasts more than 2 days — sooner for babies and elderly people.",
+   "ask": [
+    "How many times today?",
+    "Any blood in the stool, or fever?",
+    "Are you able to drink fluids and pass urine normally?"
+   ],
+   "food": [
+    "ORS, coconut water, rice water, buttermilk.",
+    "Khichdi, curd-rice, banana; avoid oily and spicy food."
+   ]
+  },
+  "vomiting": {
+   "name": "Vomiting",
+   "care": [
+    "Take small, frequent sips of ORS or water.",
+    "Rest; once vomiting settles, start with bland food like rice, toast or banana.",
+    "Avoid strong smells and oily or spicy food."
+   ],
+   "otc": "Medicines to stop vomiting should be taken only on a doctor's or pharmacist's advice.",
+   "caution": [
+    "Children and pregnant women should see a doctor before taking any medicine for vomiting."
+   ],
+   "doctor": "there is blood in the vomit, you can't keep fluids down, there is severe stomach pain or signs of dehydration, or vomiting follows a head injury.",
+   "ask": [
+    "How many times have you vomited?",
+    "Any loose motions, fever or stomach pain?",
+    "Are you able to keep water down?"
+   ],
+   "food": [
+    "Small sips of ORS, water or coconut water.",
+    "Bland food once it settles: rice, toast, banana."
+   ]
+  },
+  "acidity": {
+   "name": "Acidity",
+   "care": [
+    "Eat smaller meals and don't lie down for 2–3 hours after eating.",
+    "Cut down spicy and oily food, tea, coffee, alcohol and smoking.",
+    "Raise the head end of your bed if it is worse at night."
+   ],
+   "otc": "Antacids are commonly used for occasional acidity — follow the label.",
+   "caution": [
+    "If you need antacids often for more than 2 weeks, see a doctor."
+   ],
+   "doctor": "you have chest pain (it can be the heart), vomit blood, have black stools, difficulty swallowing or weight loss.",
+   "ask": [
+    "Is it after meals or on an empty stomach?",
+    "How often does it happen?",
+    "Any chest pain or vomiting?"
+   ],
+   "food": [
+    "Regular, smaller meals; fruits like banana and papaya.",
+    "Avoid spicy, oily and fried food, especially late at night."
+   ]
+  },
+  "stomach_pain": {
+   "name": "Stomach pain",
+   "care": [
+    "Rest and eat light food; sip water.",
+    "A hot water bag on the tummy can ease cramps.",
+    "Avoid oily, spicy food and alcohol."
+   ],
+   "otc": "Avoid taking painkillers for stomach pain without advice — they can irritate the stomach or hide a serious problem.",
+   "caution": [
+    "Pregnant women and children with stomach pain should see a doctor."
+   ],
+   "doctor": "the pain is severe or getting worse, is in the lower right side, comes with fever or repeated vomiting, the belly is hard or swollen, or there is blood in the stool or vomit.",
+   "ask": [
+    "Where exactly is the pain?",
+    "Since when?",
+    "Any fever, vomiting or loose motions?"
+   ],
+   "food": [
+    "Light food: khichdi, curd-rice, soups.",
+    "Small sips of water; avoid oily and spicy food."
+   ]
+  },
+  "body_ache": {
+   "name": "Body ache",
+   "care": [
+    "Rest and drink plenty of fluids.",
+    "A warm bath or warm compress can relax sore muscles.",
+    "Do gentle stretching once you feel better."
+   ],
+   "otc": "Paracetamol is commonly used for body ache — take it only as per the label or a doctor's advice.",
+   "caution": [
+    "Avoid ibuprofen and aspirin if dengue is possible (with fever, rash or pain behind the eyes)."
+   ],
+   "doctor": "it comes with high fever for more than 3 days, a rash, severe weakness or dark urine, or does not improve.",
+   "ask": [
+    "Do you also have fever?",
+    "Since when?",
+    "Any rash or swelling in the joints?"
+   ],
+   "food": [
+    "Fluids: water, ORS, soups.",
+    "Balanced home food with dal, vegetables and fruits."
+   ]
+  },
+  "constipation": {
+   "name": "Constipation",
+   "care": [
+    "Drink more water through the day.",
+    "Eat more fibre: fruits, vegetables, whole grains; isabgol husk with plenty of water.",
+    "Walk daily and keep a regular toilet time."
+   ],
+   "otc": "Fibre supplements like isabgol are commonly used; laxatives should be used only occasionally and as per the label.",
+   "caution": [
+    "Don't use laxatives regularly without a doctor's advice; children need a doctor's advice."
+   ],
+   "doctor": "there is blood in the stool, severe pain or vomiting, you can't pass stool or gas, you are losing weight, or it lasts more than 2 weeks.",
+   "ask": [
+    "Since how many days?",
+    "Any pain or bleeding?",
+    "How much water and fibre do you usually have?"
+   ],
+   "food": [
+    "Fruits (papaya, guava, pear), vegetables, whole grains, dal.",
+    "Plenty of water; less maida and fried food."
+   ]
+  },
+  "itching": {
+   "name": "Itching",
+   "care": [
+    "Keep the skin clean and dry; wear loose cotton clothes.",
+    "Use a mild soap and a moisturiser; avoid scratching.",
+    "Wash clothes and towels well and don't share them."
+   ],
+   "otc": "Calamine lotion and anti-allergy tablets are commonly used for itching — follow the label or ask a pharmacist.",
+   "caution": [
+    "Don't apply steroid creams without a doctor's advice — they can make fungal infections worse."
+   ],
+   "doctor": "the rash spreads widely, comes with fever, ring-shaped patches keep spreading, or it lasts more than 2 weeks. Swelling of the lips or face, or difficulty breathing, is an emergency — call 108.",
+   "ask": [
+    "Where is the itching?",
+    "Is there a rash or ring-shaped patches?",
+    "Does anyone else at home have it?"
+   ],
+   "food": [
+    "Drink enough water.",
+    "Notice whether any food seems to trigger the itching."
+   ]
+  }
+ },
+ "first_aid": {
+  "burn": [
+   "Cool the burn under gently running tap water for 20 minutes.",
+   "Remove rings or tight items near the area before swelling.",
+   "Cover loosely with a clean cloth or cling film.",
+   "Do NOT apply ice, toothpaste, butter or oil.",
+   "Go to hospital for large, deep, facial or electrical burns, or burns in children."
+  ],
+  "bleeding": [
+   "Press firmly on the wound with a clean cloth for 10 minutes without lifting.",
+   "Raise the injured part above heart level if possible.",
+   "Add more cloth on top if blood soaks through — do not remove the first layer.",
+   "Call 108 if bleeding is heavy, spurting or does not stop.",
+   "A tetanus injection may be needed for dirty or deep wounds."
+  ],
+  "snake_bite": [
+   "Call 108 and go to the nearest hospital immediately — anti-snake venom is the only treatment.",
+   "Keep the person calm and still; keep the bitten limb still and below heart level.",
+   "Remove rings, watch and tight clothing near the bite.",
+   "Do NOT cut, suck, apply ice, tie a tight tourniquet or use herbal remedies."
+  ],
+  "dog_bite": [
+   "Wash the wound with soap and running water for 15 minutes.",
+   "Apply an antiseptic; do not bandage tightly or apply chilli/oil.",
+   "Get the anti-rabies vaccine course started the same day at a hospital or PHC.",
+   "Rabies is almost 100% fatal once symptoms start, but fully preventable with timely vaccination."
+  ],
+  "fainting": [
+   "Lay the person flat and raise their legs about 30 cm.",
+   "Loosen tight clothing and ensure fresh air.",
+   "If they do not wake within a minute, or are not breathing normally, call 108 and start CPR if trained.",
+   "Once awake, give water slowly; check sugar if diabetic."
+  ],
+  "nosebleed": [
+   "Sit up and lean slightly FORWARD (not back).",
+   "Pinch the soft part of the nose for 10–15 minutes and breathe through the mouth.",
+   "A cold compress on the nose bridge can help.",
+   "Seek care if it lasts over 20 minutes, follows an injury, or you take blood thinners."
+  ],
+  "heat_stroke": [
+   "Move the person to shade or a cool room.",
+   "Cool the body with wet cloths and fanning; apply cold packs to neck, armpits and groin.",
+   "Give sips of water or ORS only if fully conscious.",
+   "Confusion, very high temperature or unconsciousness — call 108 immediately."
+  ],
+  "sprain": [
+   "Rest the injured part and do not put weight on it.",
+   "Apply ice wrapped in cloth for 15–20 minutes every 2–3 hours.",
+   "Support with a bandage and keep it raised.",
+   "If there is deformity, severe pain or you cannot move it, splint it as it lies and go to hospital for an X-ray."
+  ],
+  "choking": [
+   "If the person can cough, encourage strong coughing.",
+   "If they cannot breathe or speak: give 5 firm back blows between the shoulder blades, then 5 abdominal thrusts (Heimlich).",
+   "Repeat until the object comes out; call 108 if it does not.",
+   "For infants use back blows and chest thrusts, not abdominal thrusts."
+  ],
+  "electric_shock": [
+   "Do not touch the person until the power is switched off.",
+   "Use a dry wooden stick to separate them from the source if you cannot switch it off.",
+   "Call 108; start CPR if they are not breathing and you are trained.",
+   "All electric shocks need a medical check, even if the person seems fine."
+  ],
+  "insect_sting": [
+   "Remove a bee sting by scraping sideways; do not squeeze it.",
+   "Wash with soap and water and apply a cold compress.",
+   "For scorpion stings, keep the limb still and go to hospital, especially for children.",
+   "Swelling of face or throat, or breathing difficulty — call 108 immediately."
+  ]
+ },
+ "diet": {
+  "diabetes": [
+   "Prefer whole grains: millets (ragi, bajra, jowar), brown rice, whole wheat roti.",
+   "Fill half the plate with vegetables; add dal, curd, paneer, eggs or fish for protein.",
+   "Avoid sugary drinks, sweets, maida and fried snacks; limit fruit juice (eat whole fruit instead).",
+   "Eat at regular times; do not skip meals if you take sugar-lowering medicines."
+  ],
+  "hypertension": [
+   "Keep salt under 5 g/day (about 1 teaspoon in total); avoid pickles, papad, namkeen and processed food.",
+   "Eat more fruits, vegetables, dal and low-fat dairy (DASH-style).",
+   "Limit tea/coffee and avoid alcohol and tobacco.",
+   "Bananas, coconut water and green leafy vegetables provide potassium (check with your doctor if you have kidney disease)."
+  ],
+  "anemia": [
+   "Iron-rich foods: spinach, methi, beetroot, jaggery, dates, rajma, chana, sprouts, eggs, meat.",
+   "Add vitamin C (amla, lemon, guava, orange) with meals to improve iron absorption.",
+   "Avoid tea or coffee within 1 hour of meals.",
+   "Cooking in an iron kadhai adds some iron to food."
+  ],
+  "gerd": [
+   "Eat smaller meals and finish dinner 2–3 hours before bed.",
+   "Reduce spicy, oily, fried food, chocolate, tea/coffee and carbonated drinks.",
+   "Bananas, oats, curd, boiled vegetables and coconut water are usually gentle.",
+   "Avoid lying down right after meals."
+  ],
+  "obesity": [
+   "Use a smaller plate: half vegetables, a quarter protein, a quarter whole grains.",
+   "Cut sugary drinks, sweets, fried snacks and late-night eating.",
+   "Prefer home-cooked food with less oil; eat slowly.",
+   "Combine diet with 30–45 minutes of daily activity; aim for slow, steady weight loss (0.5–1 kg/week)."
+  ],
+  "kidney_disease": [
+   "Limit salt and avoid processed/packaged food.",
+   "Protein, potassium (banana, coconut water, tomato) and fluid limits depend on your stage — follow your nephrologist/dietitian.",
+   "Avoid painkillers and unknown herbal supplements.",
+   "Keep sugar and BP well controlled."
+  ],
+  "typhoid": [
+   "Eat soft, easily digestible food: khichdi, dal-rice, curd, boiled potatoes, bananas.",
+   "Drink plenty of boiled water, ORS, coconut water and soups.",
+   "Avoid raw salads, street food and spicy oily food until recovery.",
+   "Increase calories gradually as appetite returns."
+  ],
+  "dengue": [
+   "Drink plenty of fluids: ORS, coconut water, soups, fresh juices.",
+   "Eat light, home-cooked food.",
+   "No special food 'raises platelets' reliably — follow medical monitoring.",
+   "Avoid ibuprofen/aspirin; use paracetamol only as advised."
+  ],
+  "heart_disease": [
+   "Choose whole grains, fruits, vegetables, nuts and dal.",
+   "Use less oil; avoid vanaspati, deep-fried food and red/processed meat.",
+   "Limit salt and sugar.",
+   "Stop smoking; keep weight, BP, sugar and cholesterol in check."
+  ],
+  "gastroenteritis": [
+   "Sip ORS frequently; continue breastfeeding for babies.",
+   "Eat banana, rice, curd, khichdi, toast.",
+   "Avoid milk-heavy, oily and spicy food for a few days.",
+   "Watch for dehydration: very little urine, dry mouth, drowsiness."
+  ]
+ },
+ "topics": {
+  "sleep": {
+   "name": "Better sleep",
+   "lines": [
+    "Go to bed and wake up at the same time every day.",
+    "Avoid tea, coffee and heavy meals in the evening; stop screens an hour before bed.",
+    "Keep the room dark, quiet and cool; daylight and a walk during the day help.",
+    "Don't take sleeping pills without a doctor's advice. See a doctor if poor sleep lasts weeks, or you snore loudly and feel sleepy all day."
+   ]
+  },
+  "weight": {
+   "name": "Healthy weight loss",
+   "lines": [
+    "Aim for slow, steady weight loss through food and activity — not crash diets.",
+    "Fill half your plate with vegetables; choose whole grains and dal; cut sugar, sweets, fried snacks and sugary drinks.",
+    "Be active: brisk walking for about 150 minutes a week is a good start.",
+    "Sleep well and avoid late-night eating. Talk to a doctor before any weight-loss pills."
+   ]
+  },
+  "stress": {
+   "name": "Managing stress",
+   "lines": [
+    "Try slow breathing: breathe in for a count of four and out for a count of six, for a few minutes.",
+    "Stay active, keep a regular sleep routine and limit alcohol and tobacco.",
+    "Talk to someone you trust about how you feel.",
+    "If stress or low mood affects daily life, or you have thoughts of self-harm, call Tele-MANAS on 14416 (free, 24×7)."
+   ]
+  }
+ },
+ "lab_tests": {
+  "Hemoglobin": {
+   "name": "Hemoglobin",
+   "explanation": "Protein in red blood cells that carries oxygen."
+  },
+  "RBC Count": {
+   "name": "RBC Count",
+   "explanation": "Number of red blood cells."
+  },
+  "WBC Count": {
+   "name": "WBC Count",
+   "explanation": "White blood cells that fight infection."
+  },
+  "Platelet Count": {
+   "name": "Platelet Count",
+   "explanation": "Cells that help blood clot."
+  },
+  "Hematocrit (PCV)": {
+   "name": "Hematocrit (PCV)",
+   "explanation": "Percentage of blood made up of red cells."
+  },
+  "MCV": {
+   "name": "MCV",
+   "explanation": "Average size of red blood cells."
+  },
+  "MCH": {
+   "name": "MCH",
+   "explanation": "Average hemoglobin per red cell."
+  },
+  "MCHC": {
+   "name": "MCHC",
+   "explanation": "Hemoglobin concentration in red cells."
+  },
+  "RDW": {
+   "name": "RDW",
+   "explanation": "Variation in red blood cell size."
+  },
+  "Neutrophils": {
+   "name": "Neutrophils",
+   "explanation": "Main infection-fighting white cells."
+  },
+  "Lymphocytes": {
+   "name": "Lymphocytes",
+   "explanation": "White cells important for viral immunity."
+  },
+  "Eosinophils": {
+   "name": "Eosinophils",
+   "explanation": "White cells linked to allergy and parasites."
+  },
+  "ESR": {
+   "name": "ESR",
+   "explanation": "General marker of inflammation."
+  },
+  "Fasting Blood Sugar": {
+   "name": "Fasting Blood Sugar",
+   "explanation": "Blood sugar after 8+ hours without food."
+  },
+  "Post-Prandial Blood Sugar": {
+   "name": "Post-Prandial Blood Sugar",
+   "explanation": "Blood sugar 2 hours after a meal."
+  },
+  "Random Blood Sugar": {
+   "name": "Random Blood Sugar",
+   "explanation": "Blood sugar at any time of day."
+  },
+  "HbA1c": {
+   "name": "HbA1c",
+   "explanation": "Average blood sugar over the past 2–3 months."
+  },
+  "Total Cholesterol": {
+   "name": "Total Cholesterol",
+   "explanation": "Total fat-like substance in blood."
+  },
+  "HDL Cholesterol": {
+   "name": "HDL Cholesterol",
+   "explanation": "'Good' cholesterol — higher is better."
+  },
+  "LDL Cholesterol": {
+   "name": "LDL Cholesterol",
+   "explanation": "'Bad' cholesterol linked to heart disease."
+  },
+  "VLDL Cholesterol": {
+   "name": "VLDL Cholesterol",
+   "explanation": "A carrier of triglycerides."
+  },
+  "Triglycerides": {
+   "name": "Triglycerides",
+   "explanation": "Blood fats that rise with sugar, alcohol and excess calories."
+  },
+  "SGPT (ALT)": {
+   "name": "SGPT (ALT)",
+   "explanation": "Liver enzyme; rises when liver cells are irritated."
+  },
+  "SGOT (AST)": {
+   "name": "SGOT (AST)",
+   "explanation": "Enzyme found in liver and muscles."
+  },
+  "Total Bilirubin": {
+   "name": "Total Bilirubin",
+   "explanation": "Yellow pigment; high levels cause jaundice."
+  },
+  "Direct Bilirubin": {
+   "name": "Direct Bilirubin",
+   "explanation": "Processed bilirubin cleared by the liver."
+  },
+  "Alkaline Phosphatase": {
+   "name": "Alkaline Phosphatase",
+   "explanation": "Enzyme from liver and bones."
+  },
+  "Albumin": {
+   "name": "Albumin",
+   "explanation": "Main blood protein made by the liver."
+  },
+  "Total Protein": {
+   "name": "Total Protein",
+   "explanation": "Total protein in blood."
+  },
+  "Serum Creatinine": {
+   "name": "Serum Creatinine",
+   "explanation": "Waste product filtered by the kidneys."
+  },
+  "Blood Urea": {
+   "name": "Blood Urea",
+   "explanation": "Waste product of protein breakdown."
+  },
+  "Uric Acid": {
+   "name": "Uric Acid",
+   "explanation": "High levels can cause gout."
+  },
+  "eGFR": {
+   "name": "eGFR",
+   "explanation": "Estimate of how well the kidneys filter."
+  },
+  "Sodium": {
+   "name": "Sodium",
+   "explanation": "Electrolyte for fluid balance and nerves."
+  },
+  "Potassium": {
+   "name": "Potassium",
+   "explanation": "Electrolyte important for heart rhythm."
+  },
+  "Calcium": {
+   "name": "Calcium",
+   "explanation": "Mineral for bones, muscles and nerves."
+  },
+  "TSH": {
+   "name": "TSH",
+   "explanation": "Signal from the brain to the thyroid; high often means underactive thyroid."
+  },
+  "T3": {
+   "name": "T3",
+   "explanation": "Thyroid hormone."
+  },
+  "T4": {
+   "name": "T4",
+   "explanation": "Main thyroid hormone."
+  },
+  "Free T4": {
+   "name": "Free T4",
+   "explanation": "Active, unbound thyroid hormone."
+  },
+  "Vitamin D": {
+   "name": "Vitamin D",
+   "explanation": "Needed for bones and immunity; deficiency is very common in India."
+  },
+  "Vitamin B12": {
+   "name": "Vitamin B12",
+   "explanation": "Needed for nerves and red blood cells."
+  },
+  "Serum Iron": {
+   "name": "Serum Iron",
+   "explanation": "Iron circulating in blood."
+  },
+  "Ferritin": {
+   "name": "Ferritin",
+   "explanation": "Iron stores in the body."
+  },
+  "CRP": {
+   "name": "CRP",
+   "explanation": "Marker of inflammation or infection."
+  }
+ },
+ "rx_frequency": {
+  "Four times daily (1-1-1-1)": "Four times daily (1-1-1-1)",
+  "Three times daily (1-1-1)": "Three times daily (1-1-1)",
+  "Twice daily — morning & night (1-0-1)": "Twice daily — morning & night (1-0-1)",
+  "Twice daily — morning & afternoon (1-1-0)": "Twice daily — morning & afternoon (1-1-0)",
+  "Twice daily — afternoon & night (0-1-1)": "Twice daily — afternoon & night (0-1-1)",
+  "Once daily — morning (1-0-0)": "Once daily — morning (1-0-0)",
+  "Once daily — night (0-0-1)": "Once daily — night (0-0-1)",
+  "Once daily — afternoon (0-1-0)": "Once daily — afternoon (0-1-0)",
+  "Four times daily (QID)": "Four times daily (QID)",
+  "Three times daily (TDS)": "Three times daily (TDS)",
+  "Twice daily (BD)": "Twice daily (BD)",
+  "Once daily (OD)": "Once daily (OD)",
+  "At bedtime (HS)": "At bedtime (HS)",
+  "Only when needed (SOS)": "Only when needed (SOS)",
+  "Immediately, once (STAT)": "Immediately, once (STAT)",
+  "Once a week": "Once a week",
+  "Three times daily": "Three times daily",
+  "Twice daily": "Twice daily",
+  "Once daily": "Once daily"
+ },
+ "rx_timing": {
+  "Before food": "Before food",
+  "After food": "After food",
+  "Empty stomach": "Empty stomach",
+  "At night": "At night",
+  "With food": "With food"
+ }
+}

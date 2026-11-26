@@ -1,0 +1,46 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Setup (first time)",
+      "type": "shell",
+      "windows": { "command": "powershell -ExecutionPolicy Bypass -File scripts/setup.ps1" },
+      "command": "bash scripts/setup.sh",
+      "problemMatcher": []
+    },
+    {
+      "label": "Backend: FastAPI :8000",
+      "type": "shell",
+      "windows": { "command": ".venv\\Scripts\\python -m uvicorn backend.main:app --reload --port 8000" },
+      "command": ".venv/bin/python -m uvicorn backend.main:app --reload --port 8000",
+      "isBackground": true,
+      "problemMatcher": []
+    },
+    {
+      "label": "Frontend: Vite :5173",
+      "type": "shell",
+      "command": "npm run dev",
+      "isBackground": true,
+      "problemMatcher": []
+    },
+    {
+      "label": "Start: backend + frontend",
+      "dependsOn": ["Backend: FastAPI :8000", "Frontend: Vite :5173"],
+      "dependsOrder": "parallel",
+      "problemMatcher": []
+    },
+    {
+      "label": "Test: backend (pytest)",
+      "type": "shell",
+      "windows": { "command": ".venv\\Scripts\\python -m pytest -q" },
+      "command": ".venv/bin/python -m pytest -q",
+      "problemMatcher": []
+    },
+    {
+      "label": "Test: frontend build",
+      "type": "shell",
+      "command": "npm run build",
+      "problemMatcher": ["$tsc"]
+    }
+  ]
+}

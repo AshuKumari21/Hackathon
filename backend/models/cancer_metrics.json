@@ -1,0 +1,140 @@
+{
+ "task": "Cancer diagnosis from lifestyle and history data \u2014 RESEARCH ONLY, not used for patient predictions",
+ "research_only": true,
+ "note": "Lifestyle factors cannot diagnose cancer. This model is not used anywhere patients see; cancer needs examination and tests by a doctor.",
+ "dataset": {
+  "name": "Cancer Prediction Dataset (Rabie El Kharoua, Kaggle)",
+  "source": "https://www.kaggle.com/datasets/rabieelkharoua/cancer-prediction-dataset",
+  "licence": "CC BY 4.0",
+  "rows_raw": 1500,
+  "missing_values": 0,
+  "duplicate_rows_removed": 0,
+  "rows": 1500,
+  "train": 1200,
+  "test": 300,
+  "split": "stratified 80/20 train/test, random_state 42",
+  "class_balance": {
+   "no_cancer": 943,
+   "cancer": 557
+  },
+  "gender_coding": "0 = male, 1 = female",
+  "identical_feature_rows_in_train_and_test": 0,
+  "same_features_different_label_rows": 0
+ },
+ "features": [
+  "Age",
+  "Gender",
+  "BMI",
+  "Smoking",
+  "GeneticRisk",
+  "PhysicalActivity",
+  "AlcoholIntake",
+  "CancerHistory"
+ ],
+ "leakage": {
+  "single_column_macro_f1": {
+   "Age": 0.582,
+   "Gender": 0.601,
+   "BMI": 0.587,
+   "Smoking": 0.609,
+   "GeneticRisk": 0.608,
+   "PhysicalActivity": 0.622,
+   "AlcoholIntake": 0.577,
+   "CancerHistory": 0.636
+  },
+  "shuffled_label_macro_f1": 0.4764,
+  "finding": "No leakage found: no row is in both train and test, no single column reveals the label (best alone 0.64), and with shuffled labels the model falls to chance (0.48). The single 300-row test split is optimistic: over 25 repeated splits macro F1 is 0.921 (0.895-0.953). The data looks generated (no clinical source), so real-world accuracy is unknown."
+ },
+ "repeated_cv_macro_f1": {
+  "mean": 0.9212,
+  "min": 0.8949,
+  "max": 0.9533,
+  "splits": 25
+ },
+ "comparison": {
+  "logistic_regression": {
+   "accuracy": 0.84,
+   "precision": 0.8274,
+   "recall": 0.8414,
+   "f1": 0.8324,
+   "cv_macro_f1_train": 0.8436,
+   "train_seconds": 0.06
+  },
+  "random_forest": {
+   "accuracy": 0.9533,
+   "precision": 0.9575,
+   "recall": 0.9425,
+   "f1": 0.9492,
+   "cv_macro_f1_train": 0.9036,
+   "train_seconds": 7.39
+  },
+  "xgboost": {
+   "accuracy": 0.9567,
+   "precision": 0.9579,
+   "recall": 0.9489,
+   "f1": 0.9531,
+   "cv_macro_f1_train": 0.9117,
+   "train_seconds": 2.4
+  }
+ },
+ "selected": {
+  "model": "xgboost",
+  "selected_by": "5-fold CV macro F1 on the train split",
+  "test": {
+   "accuracy": 0.9567,
+   "precision": 0.9579,
+   "recall": 0.9489,
+   "f1": 0.9531,
+   "per_class": {
+    "no_cancer": {
+     "precision": 0.9536082474226805,
+     "recall": 0.9788359788359788,
+     "f1-score": 0.9660574412532638,
+     "support": 189.0
+    },
+    "cancer": {
+     "precision": 0.9622641509433962,
+     "recall": 0.918918918918919,
+     "f1-score": 0.9400921658986175,
+     "support": 111.0
+    },
+    "accuracy": 0.9566666666666667,
+    "macro avg": {
+     "precision": 0.9579361991830384,
+     "recall": 0.948877448877449,
+     "f1-score": 0.9530748035759407,
+     "support": 300.0
+    },
+    "weighted avg": {
+     "precision": 0.9568109317253453,
+     "recall": 0.9566666666666667,
+     "f1-score": 0.9564502893720447,
+     "support": 300.0
+    }
+   },
+   "confusion_matrix": [
+    [
+     185,
+     4
+    ],
+    [
+     9,
+     102
+    ]
+   ],
+   "cv_macro_f1_train": 0.9117,
+   "train_seconds": 2.4
+  },
+  "feature_importance": {
+   "Age": 0.0653,
+   "Gender": 0.1251,
+   "BMI": 0.0705,
+   "Smoking": 0.1294,
+   "GeneticRisk": 0.2047,
+   "PhysicalActivity": 0.0592,
+   "AlcoholIntake": 0.0675,
+   "CancerHistory": 0.2784
+  }
+ },
+ "seconds": 29.8
+}

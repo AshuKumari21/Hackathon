@@ -1,0 +1,634 @@
+{
+ "Paracetamol": {
+  "use": "Fever and mild to moderate pain",
+  "caution": "Do not exceed the label's daily maximum; avoid with heavy alcohol use or liver disease."
+ },
+ "Ibuprofen": {
+  "use": "Pain, swelling, fever",
+  "caution": "Take after food; avoid in dengue, stomach ulcer, kidney disease, late pregnancy."
+ },
+ "Diclofenac": {
+  "use": "Joint, muscle and back pain",
+  "caution": "Take after food; can irritate stomach and affect kidneys."
+ },
+ "Aceclofenac": {
+  "use": "Pain and inflammation in arthritis",
+  "caution": "Take after food; avoid with stomach ulcers."
+ },
+ "Nimesulide": {
+  "use": "Short-term pain and fever in adults",
+  "caution": "Not for children under 12; can affect the liver."
+ },
+ "Aspirin": {
+  "use": "Heart attack and stroke prevention (low dose)",
+  "caution": "Avoid in dengue and children; can cause stomach bleeding."
+ },
+ "Tramadol": {
+  "use": "Moderate to severe pain",
+  "caution": "Prescription only; can cause drowsiness and dependence."
+ },
+ "Amoxicillin": {
+  "use": "Bacterial infections (throat, ear, chest, teeth)",
+  "caution": "Complete the course; tell the doctor about penicillin allergy."
+ },
+ "Amoxicillin + Clavulanic acid": {
+  "use": "Bacterial infections",
+  "caution": "Take with food; complete the course."
+ },
+ "Azithromycin": {
+  "use": "Respiratory, throat and skin infections, typhoid",
+  "caution": "Usually once daily; complete the course."
+ },
+ "Cefixime": {
+  "use": "Typhoid, urinary and respiratory infections",
+  "caution": "Complete the course."
+ },
+ "Cefuroxime": {
+  "use": "Bacterial infections",
+  "caution": "Take after food; complete the course."
+ },
+ "Cefpodoxime": {
+  "use": "Respiratory and urinary infections",
+  "caution": "Complete the course."
+ },
+ "Ciprofloxacin": {
+  "use": "Urinary and gut infections",
+  "caution": "Avoid in children and pregnancy unless advised; may affect tendons."
+ },
+ "Ofloxacin": {
+  "use": "Urinary, gut and typhoid infections",
+  "caution": "Complete the course."
+ },
+ "Levofloxacin": {
+  "use": "Chest and urinary infections",
+  "caution": "May affect tendons and blood sugar."
+ },
+ "Metronidazole": {
+  "use": "Amoebic dysentery, gut and dental infections",
+  "caution": "Strictly avoid alcohol; metallic taste is common."
+ },
+ "Ornidazole": {
+  "use": "Amoebic and giardia infections",
+  "caution": "Avoid alcohol."
+ },
+ "Ofloxacin + Ornidazole": {
+  "use": "Diarrhoea and dysentery of mixed cause",
+  "caution": "Avoid alcohol; prescription only."
+ },
+ "Doxycycline": {
+  "use": "Acne, chest infections, scrub typhus",
+  "caution": "Take with water, stay upright 30 min; avoid in children and pregnancy."
+ },
+ "Nitrofurantoin": {
+  "use": "Urinary tract infection",
+  "caution": "Take with food; urine may turn darker."
+ },
+ "Fluconazole": {
+  "use": "Fungal and yeast infections",
+  "caution": "May interact with other medicines."
+ },
+ "Itraconazole": {
+  "use": "Skin fungal infections (ringworm)",
+  "caution": "Take with food; complete the course."
+ },
+ "Terbinafine": {
+  "use": "Ringworm and nail fungus",
+  "caution": "Complete the advised duration."
+ },
+ "Clotrimazole": {
+  "use": "Fungal skin infections",
+  "caution": "Apply for the full duration even after itching stops."
+ },
+ "Luliconazole": {
+  "use": "Ringworm, jock itch",
+  "caution": "Apply for the full duration."
+ },
+ "Albendazole": {
+  "use": "Intestinal worms",
+  "caution": "Often a single dose; avoid in pregnancy."
+ },
+ "Ivermectin": {
+  "use": "Scabies, worm infections",
+  "caution": "Use only as prescribed."
+ },
+ "Permethrin": {
+  "use": "Scabies and lice",
+  "caution": "Apply neck down, wash after 8–12 hours; treat family members."
+ },
+ "Artemether + Lumefantrine": {
+  "use": "Malaria (falciparum)",
+  "caution": "Take with fatty food; complete all doses."
+ },
+ "Chloroquine": {
+  "use": "Malaria (vivax)",
+  "caution": "Take after food; complete the course."
+ },
+ "Primaquine": {
+  "use": "Prevents relapse of vivax malaria",
+  "caution": "G6PD test may be needed first."
+ },
+ "Isoniazid": {
+  "use": "Tuberculosis",
+  "caution": "Part of TB regimen; never stop midway."
+ },
+ "Rifampicin": {
+  "use": "Tuberculosis",
+  "caution": "Turns urine orange-red (harmless); reduces effect of birth control pills."
+ },
+ "Metformin": {
+  "use": "Type 2 diabetes",
+  "caution": "Take with or after food; stomach upset is common initially."
+ },
+ "Glimepiride": {
+  "use": "Type 2 diabetes",
+  "caution": "Can cause low sugar — do not skip meals."
+ },
+ "Gliclazide": {
+  "use": "Type 2 diabetes",
+  "caution": "Can cause low sugar — do not skip meals."
+ },
+ "Glimepiride + Metformin": {
+  "use": "Type 2 diabetes",
+  "caution": "Can cause low sugar; take with food."
+ },
+ "Sitagliptin": {
+  "use": "Type 2 diabetes",
+  "caution": "Low risk of low sugar on its own."
+ },
+ "Vildagliptin": {
+  "use": "Type 2 diabetes",
+  "caution": "Liver tests may be advised."
+ },
+ "Teneligliptin": {
+  "use": "Type 2 diabetes",
+  "caution": "Take as prescribed."
+ },
+ "Dapagliflozin": {
+  "use": "Type 2 diabetes, heart failure, kidney disease",
+  "caution": "Drink enough water; maintain genital hygiene."
+ },
+ "Empagliflozin": {
+  "use": "Type 2 diabetes, heart failure",
+  "caution": "Drink enough water."
+ },
+ "Voglibose": {
+  "use": "Controls sugar after meals",
+  "caution": "Take just before meals; gas is common."
+ },
+ "Insulin Glargine": {
+  "use": "Diabetes",
+  "caution": "Injection; check sugar regularly; know signs of low sugar."
+ },
+ "Amlodipine": {
+  "use": "High blood pressure, angina",
+  "caution": "May cause ankle swelling."
+ },
+ "Telmisartan": {
+  "use": "High blood pressure",
+  "caution": "Check kidney function and potassium periodically."
+ },
+ "Telmisartan + Hydrochlorothiazide": {
+  "use": "High blood pressure",
+  "caution": "May increase urination."
+ },
+ "Telmisartan + Amlodipine": {
+  "use": "High blood pressure",
+  "caution": "May cause ankle swelling."
+ },
+ "Losartan": {
+  "use": "High blood pressure, kidney protection in diabetes",
+  "caution": "Avoid in pregnancy."
+ },
+ "Olmesartan": {
+  "use": "High blood pressure",
+  "caution": "Avoid in pregnancy."
+ },
+ "Ramipril": {
+  "use": "High BP, heart failure",
+  "caution": "Dry cough is a known side effect."
+ },
+ "Enalapril": {
+  "use": "High BP, heart failure",
+  "caution": "Dry cough is a known side effect."
+ },
+ "Metoprolol": {
+  "use": "High BP, angina, heart rate control",
+  "caution": "Do not stop suddenly."
+ },
+ "Atenolol": {
+  "use": "High BP, angina",
+  "caution": "Do not stop suddenly."
+ },
+ "Bisoprolol": {
+  "use": "High BP, heart failure",
+  "caution": "Do not stop suddenly."
+ },
+ "Propranolol": {
+  "use": "Migraine prevention, tremor, anxiety symptoms, BP",
+  "caution": "Avoid in asthma; do not stop suddenly."
+ },
+ "Hydrochlorothiazide": {
+  "use": "High BP, swelling",
+  "caution": "Increases urination."
+ },
+ "Furosemide": {
+  "use": "Swelling due to heart, kidney or liver disease",
+  "caution": "Increases urination; may lower potassium."
+ },
+ "Spironolactone": {
+  "use": "Heart failure, liver swelling",
+  "caution": "Potassium may rise; regular blood tests."
+ },
+ "Torsemide": {
+  "use": "Swelling, BP",
+  "caution": "Increases urination."
+ },
+ "Atorvastatin": {
+  "use": "High cholesterol, heart attack prevention",
+  "caution": "Report unexplained muscle pain."
+ },
+ "Rosuvastatin": {
+  "use": "High cholesterol",
+  "caution": "Report unexplained muscle pain."
+ },
+ "Clopidogrel": {
+  "use": "After heart attack or stent; stroke prevention",
+  "caution": "Increases bleeding risk; do not stop without cardiologist advice."
+ },
+ "Aspirin + Clopidogrel": {
+  "use": "After heart attack or stent",
+  "caution": "Bleeding risk; do not stop on your own."
+ },
+ "Isosorbide mononitrate": {
+  "use": "Angina prevention",
+  "caution": "Headache is common; avoid with sildenafil."
+ },
+ "Warfarin": {
+  "use": "Prevents blood clots",
+  "caution": "Needs regular INR tests; many food and drug interactions."
+ },
+ "Levothyroxine": {
+  "use": "Hypothyroidism",
+  "caution": "Take empty stomach in the morning, 30–60 min before food."
+ },
+ "Carbimazole": {
+  "use": "Hyperthyroidism",
+  "caution": "Report sore throat or fever promptly."
+ },
+ "Pantoprazole": {
+  "use": "Acidity, GERD, ulcers",
+  "caution": "Take 30 minutes before breakfast."
+ },
+ "Pantoprazole + Domperidone": {
+  "use": "Acidity with bloating or nausea",
+  "caution": "Take before breakfast."
+ },
+ "Omeprazole": {
+  "use": "Acidity, GERD, ulcers",
+  "caution": "Take before meals."
+ },
+ "Rabeprazole": {
+  "use": "Acidity, GERD",
+  "caution": "Take before breakfast."
+ },
+ "Rabeprazole + Domperidone": {
+  "use": "Acidity with bloating",
+  "caution": "Take before breakfast."
+ },
+ "Esomeprazole": {
+  "use": "Acidity, GERD",
+  "caution": "Take before meals."
+ },
+ "Ranitidine": {
+  "use": "Acidity (largely replaced by famotidine/PPIs)",
+  "caution": "Many brands withdrawn; ask your doctor for alternatives."
+ },
+ "Famotidine": {
+  "use": "Acidity, ulcers",
+  "caution": "Take as prescribed."
+ },
+ "Domperidone": {
+  "use": "Nausea, vomiting, bloating",
+  "caution": "Short-term use; heart rhythm caution."
+ },
+ "Ondansetron": {
+  "use": "Nausea and vomiting",
+  "caution": "May cause constipation or headache."
+ },
+ "Antacid (Magnesium + Aluminium hydroxide)": {
+  "use": "Quick relief from acidity",
+  "caution": "Keep a 2-hour gap from other medicines."
+ },
+ "Sucralfate": {
+  "use": "Stomach ulcers",
+  "caution": "Take on empty stomach."
+ },
+ "Loperamide": {
+  "use": "Non-bloody diarrhoea in adults",
+  "caution": "Avoid with blood in stool or high fever; not for young children."
+ },
+ "Oral Rehydration Salts": {
+  "use": "Dehydration from diarrhoea or vomiting",
+  "caution": "Mix exactly as per pack in clean water."
+ },
+ "Racecadotril": {
+  "use": "Acute diarrhoea",
+  "caution": "Use with ORS."
+ },
+ "Probiotic (Saccharomyces / Lactobacillus)": {
+  "use": "Diarrhoea, antibiotic-associated gut upset",
+  "caution": "Generally safe."
+ },
+ "Lactulose": {
+  "use": "Constipation, liver disease",
+  "caution": "May cause gas initially."
+ },
+ "Isabgol (Psyllium husk)": {
+  "use": "Constipation",
+  "caution": "Take with plenty of water."
+ },
+ "Bisacodyl": {
+  "use": "Constipation",
+  "caution": "Short-term use only."
+ },
+ "Drotaverine": {
+  "use": "Stomach cramps, colic",
+  "caution": "Take as prescribed."
+ },
+ "Dicyclomine": {
+  "use": "Abdominal cramps, colic",
+  "caution": "May cause dry mouth."
+ },
+ "Mefenamic acid": {
+  "use": "Period pain, mild pain",
+  "caution": "Take after food."
+ },
+ "Ursodeoxycholic acid": {
+  "use": "Gallstones, some liver conditions",
+  "caution": "Take with food."
+ },
+ "Cetirizine": {
+  "use": "Allergy, sneezing, itching, hives",
+  "caution": "May cause drowsiness."
+ },
+ "Levocetirizine": {
+  "use": "Allergy, runny nose, itching",
+  "caution": "May cause drowsiness."
+ },
+ "Fexofenadine": {
+  "use": "Allergy, hives",
+  "caution": "Avoid fruit juice at the same time."
+ },
+ "Montelukast + Levocetirizine": {
+  "use": "Allergic cold, asthma with allergy",
+  "caution": "Report mood or sleep changes."
+ },
+ "Montelukast": {
+  "use": "Asthma and allergy prevention",
+  "caution": "Report mood or sleep changes."
+ },
+ "Chlorpheniramine": {
+  "use": "Cold and allergy symptoms",
+  "caution": "Causes drowsiness; avoid driving."
+ },
+ "Phenylephrine + Paracetamol + Chlorpheniramine": {
+  "use": "Cold, blocked nose, fever",
+  "caution": "Causes drowsiness; avoid in high BP unless advised."
+ },
+ "Dextromethorphan": {
+  "use": "Dry cough",
+  "caution": "Not for children under 4; avoid with other sedatives."
+ },
+ "Ambroxol": {
+  "use": "Cough with mucus",
+  "caution": "Drink plenty of water."
+ },
+ "Guaifenesin + Terbutaline + Bromhexine": {
+  "use": "Productive cough with wheeze",
+  "caution": "May cause tremor or palpitations."
+ },
+ "Salbutamol": {
+  "use": "Asthma and wheezing relief",
+  "caution": "Seek care if needed more often than usual."
+ },
+ "Budesonide + Formoterol": {
+  "use": "Asthma and COPD control",
+  "caution": "Rinse mouth after use."
+ },
+ "Fluticasone + Salmeterol": {
+  "use": "Asthma and COPD control",
+  "caution": "Rinse mouth after use."
+ },
+ "Budesonide": {
+  "use": "Asthma control, nebulisation",
+  "caution": "Rinse mouth after use."
+ },
+ "Tiotropium": {
+  "use": "COPD",
+  "caution": "Use once daily as prescribed."
+ },
+ "Doxofylline": {
+  "use": "Asthma and COPD",
+  "caution": "May cause palpitations."
+ },
+ "Prednisolone": {
+  "use": "Inflammation, allergy, asthma attacks",
+  "caution": "Do not stop suddenly after long use; raises sugar."
+ },
+ "Methylprednisolone": {
+  "use": "Severe inflammation and allergy",
+  "caution": "Raises sugar; take after food."
+ },
+ "Dexamethasone": {
+  "use": "Severe inflammation, allergy",
+  "caution": "Prescription only; raises sugar."
+ },
+ "Hydroxychloroquine": {
+  "use": "Rheumatoid arthritis, lupus",
+  "caution": "Yearly eye check-up."
+ },
+ "Methotrexate": {
+  "use": "Rheumatoid arthritis, psoriasis",
+  "caution": "Usually ONCE A WEEK — never daily; regular blood tests."
+ },
+ "Folic acid": {
+  "use": "Anemia, pregnancy, with methotrexate",
+  "caution": "Generally safe."
+ },
+ "Ferrous sulphate / Iron": {
+  "use": "Iron-deficiency anemia",
+  "caution": "Stools may turn black; take with vitamin C, not with tea or milk."
+ },
+ "Calcium + Vitamin D3": {
+  "use": "Bone health, calcium deficiency",
+  "caution": "Keep a gap from iron and thyroid tablets."
+ },
+ "Cholecalciferol (Vitamin D3)": {
+  "use": "Vitamin D deficiency",
+  "caution": "Often weekly or monthly dosing — follow prescription exactly."
+ },
+ "Methylcobalamin (Vitamin B12)": {
+  "use": "B12 deficiency, nerve tingling",
+  "caution": "Generally safe."
+ },
+ "Multivitamin": {
+  "use": "Nutritional support",
+  "caution": "Not a substitute for a balanced diet."
+ },
+ "Zinc": {
+  "use": "Diarrhoea in children, immunity",
+  "caution": "Take as advised."
+ },
+ "Pregabalin": {
+  "use": "Nerve pain, diabetic neuropathy",
+  "caution": "Causes drowsiness and dizziness."
+ },
+ "Gabapentin": {
+  "use": "Nerve pain, seizures",
+  "caution": "Causes drowsiness."
+ },
+ "Amitriptyline": {
+  "use": "Nerve pain, migraine prevention, depression",
+  "caution": "Causes drowsiness; take at night."
+ },
+ "Sumatriptan": {
+  "use": "Migraine attack",
+  "caution": "Not for heart disease patients."
+ },
+ "Flunarizine": {
+  "use": "Migraine prevention, vertigo",
+  "caution": "May cause drowsiness or weight gain."
+ },
+ "Betahistine": {
+  "use": "Vertigo, Meniere's disease",
+  "caution": "Take with food."
+ },
+ "Cinnarizine": {
+  "use": "Vertigo, motion sickness",
+  "caution": "Causes drowsiness."
+ },
+ "Escitalopram": {
+  "use": "Depression, anxiety",
+  "caution": "Takes 2–4 weeks to work; do not stop suddenly."
+ },
+ "Sertraline": {
+  "use": "Depression, anxiety, OCD",
+  "caution": "Do not stop suddenly."
+ },
+ "Alprazolam": {
+  "use": "Anxiety (short-term)",
+  "caution": "Habit-forming; avoid alcohol and driving."
+ },
+ "Clonazepam": {
+  "use": "Seizures, panic disorder",
+  "caution": "Habit-forming; do not stop suddenly."
+ },
+ "Zolpidem": {
+  "use": "Short-term insomnia",
+  "caution": "Habit-forming; take only at bedtime."
+ },
+ "Levetiracetam": {
+  "use": "Seizures / epilepsy",
+  "caution": "Never stop suddenly."
+ },
+ "Sodium valproate": {
+  "use": "Seizures, bipolar disorder",
+  "caution": "Avoid in pregnancy unless advised; liver tests."
+ },
+ "Phenytoin": {
+  "use": "Seizures",
+  "caution": "Regular blood levels may be checked."
+ },
+ "Tamsulosin": {
+  "use": "Enlarged prostate, kidney stone passage",
+  "caution": "May cause dizziness on standing."
+ },
+ "Potassium citrate": {
+  "use": "Kidney stones, burning urination",
+  "caution": "Dilute in water as directed."
+ },
+ "Sildenafil": {
+  "use": "Erectile dysfunction, pulmonary hypertension",
+  "caution": "Never with nitrates (heart medicines)."
+ },
+ "Mupirocin": {
+  "use": "Skin infections (impetigo, infected wounds)",
+  "caution": "Apply thin layer as advised."
+ },
+ "Fusidic acid": {
+  "use": "Skin infections",
+  "caution": "Apply as advised."
+ },
+ "Silver sulfadiazine": {
+  "use": "Burns",
+  "caution": "For burns as advised."
+ },
+ "Clobetasol": {
+  "use": "Psoriasis, severe eczema",
+  "caution": "Never on face or for fungal infection; short courses only."
+ },
+ "Betamethasone": {
+  "use": "Eczema, dermatitis",
+  "caution": "Do not use for ringworm; short courses only."
+ },
+ "Mometasone": {
+  "use": "Eczema, dermatitis",
+  "caution": "Short courses only."
+ },
+ "Calamine": {
+  "use": "Itching, rashes, sunburn",
+  "caution": "External use."
+ },
+ "Adapalene": {
+  "use": "Acne",
+  "caution": "Apply at night; use sunscreen; avoid in pregnancy."
+ },
+ "Clindamycin gel": {
+  "use": "Acne",
+  "caution": "Apply thin layer."
+ },
+ "Benzoyl peroxide": {
+  "use": "Acne",
+  "caution": "Can bleach fabric; may dry skin."
+ },
+ "Ketoconazole": {
+  "use": "Dandruff, fungal infections",
+  "caution": "External use."
+ },
+ "Minoxidil": {
+  "use": "Hair loss",
+  "caution": "Results take months; shedding may increase initially."
+ },
+ "Oseltamivir": {
+  "use": "Influenza",
+  "caution": "Works best when started within 48 hours."
+ },
+ "Acyclovir": {
+  "use": "Chickenpox, shingles, herpes",
+  "caution": "Drink plenty of water."
+ },
+ "Valacyclovir": {
+  "use": "Shingles, herpes",
+  "caution": "Drink plenty of water."
+ },
+ "Tenofovir": {
+  "use": "Hepatitis B, HIV",
+  "caution": "Do not stop without specialist advice."
+ },
+ "Norethisterone": {
+  "use": "Period problems, delaying periods",
+  "caution": "Prescription only."
+ },
+ "Tranexamic acid": {
+  "use": "Heavy menstrual bleeding",
+  "caution": "Avoid with history of clots."
+ },
+ "Progesterone": {
+  "use": "Pregnancy support, menstrual problems",
+  "caution": "Use only as prescribed."
+ },
+ "Clomiphene": {
+  "use": "Infertility",
+  "caution": "Specialist supervision needed."
+ }
+}

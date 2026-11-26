@@ -1,0 +1,17 @@
+{
+ "prescription_printed": {
+  "samples": 40,
+  "medicine_recall": 1.0,
+  "medicine_precision": 1.0,
+  "dosage_accuracy": 0.9461538461538461,
+  "frequency_accuracy": 1.0
+ },
+ "lab_report_printed": {
+  "samples": 30,
+  "tests_total": 198,
+  "test_detection_recall": 0.98989898989899,
+  "value_accuracy": 0.9744897959183674,
+  "status_accuracy": 0.9846938775510204
+ },
+ "note": "Synthetic printed documents with photo-like noise. Handwriting is routed to Gemini fallback when confidence is low."
+}
